@@ -1,4 +1,4 @@
-[Good PRs in Google Gemini CLI](https://github.com/google-gemini/gemini-cli/pulls?q=is%3Apr+is%3Amerged+author%3Apsinha40898)
+[good PRs in Google Gemini CLI](https://github.com/google-gemini/gemini-cli/pulls?q=is%3Apr+is%3Amerged+author%3Apsinha40898)
 
 [little noob PRs in Vercel AI SDK](https://github.com/vercel/ai/pulls?q=is%3Apr+is%3Amerged+author%3Apsinha40898)
 
